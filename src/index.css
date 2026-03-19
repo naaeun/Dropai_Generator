@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'ABCDiatypeSemiMono';
+  src: url('./fonts/ABCDiatypeSemi-Mono-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@layer base {
+
+  html,
+  body,
+  #root {
+    @apply h-full w-full m-0 p-0 overflow-hidden bg-zinc-950 text-zinc-50 antialiased;
+  }
+
+  .logo-mask {
+    background-color: #5078FF;
+    mask-image: url('./assets/dropai_logo.svg');
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: left center;
+    -webkit-mask-image: url('./assets/dropai_logo.svg');
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: left center;
+  }
+}
